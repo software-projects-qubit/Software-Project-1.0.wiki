@@ -2,7 +2,7 @@
 
 Our App consists of 9 packages, each with its own specific task. Here is a list of the packages that compose our app:
 **Package	Description**
-* com.wits.witssrcconnect	 
+*     com.wits.witssrcconnect	 
 * com.wits.witssrcconnect.activities	 
 * com.wits.witssrcconnect.adapters	 
 * com.wits.witssrcconnect.bottom_sheets	 
